@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; 
+    color: #333; 
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+.main-container {
+    max-width: 800px;
+    margin: 40px auto; 
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+
+.ejercicio-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #f9f9f9;
+}
+
+.ejercicio-card h3 {
+    text-align: center;
+    color: #2980b9; 
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #e2e2e2;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.form-elements {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; 
+}
+
+label {
+    text-align: right;
+    margin-right: 10px;
+}
+
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 150px;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px; 
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.resultado {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.resultado.diferencia {
+    color: #27ae60;
+}
+
+.resultado.elevado {
+    color: #3498db;
+}
+
+.resultado.saludo {
+    color: #27ae60;
+}
+
+.resultado.cafe {
+    color: #785503;
+}
